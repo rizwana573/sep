@@ -1,0 +1,32 @@
+*{
+    font-family:arial;
+    margin:0;
+    padding:0;
+    text-align: center;
+    font-weight:700;
+}
+body{
+    background: lightblue;
+}
+.basketContainer{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    max-width:90%;
+    margin:100px auto;
+}
+button img{
+    width:80px;
+    cursor: pointer;
+}
+.error{
+    display:none;
+    color: red;
+}
+.error.show{
+    display: block;
+}
+button.disabled{
+    opacity:0.5;
+    pointer-events: none;
+}
