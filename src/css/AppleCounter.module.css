@@ -1,0 +1,12 @@
+.redBasket{
+   padding: 20px;
+   border: 1px solid #000;
+   background: rgb(249, 96, 96);
+   border-radius: 8px;
+}
+.greenBasket{
+   padding: 20px;
+   border: 1px solid #000;
+   background: rgb(96, 249, 190);
+    border-radius: 8px;
+}
